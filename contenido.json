@@ -1,0 +1,14 @@
+{
+  "portada": {"titulo":"Descubre Vélez","imagen":"media/velez.webp","alt":"Tejados de barro entre las montañas de Santander"},
+  "temas":[
+    {"nombre":"Eventos","imagen":"media/0.webp","alt":"Desfile con sombreros y pañuelos rojos","titulo":"Agosto en Vélez","texto":["El Festival Nacional de la Guabina y el Tiple reúne a cantadoras, músicos y bailarines. En el Desfile de las Flores, las calles se llenan de arreglos florales que las familias preparan con semanas de anticipación.","Las fiestas suelen celebrarse en agosto. Las fechas y los horarios de la próxima edición están por confirmar."]},
+    {"nombre":"Tradiciones","imagen":"media/1.webp","alt":"Flores bordadas en una falda negra","titulo":"El baile del torbellino","texto":["En el torbellino, la pareja se acerca y se aparta con pasos cortos. Fíjate en el vuelo de la falda cuando la bailarina gira y en el juego de miradas que acompaña cada vuelta.","Los bordados de flores en las faldas y los encajes de las blusas cuentan otra parte de la fiesta, la del trabajo paciente de las manos que confeccionan el traje veleño."]},
+    {"nombre":"Música","imagen":"media/2.webp","alt":"Manos tocando un instrumento de cuerda","titulo":"Guabina y tiple","texto":["En la guabina veleña, las voces se encuentran para cantar coplas a capela. Entre una copla y otra, los instrumentos retoman el torbellino. Escucha cómo el rasgueo del tiple marca el paso para volver a bailar."],"audio":"media/aire.mp3","credito":"Aire en tres tiempos · Maqueta instrumental digital original"},
+    {"nombre":"Bocadillo","imagen":"media/3.webp","alt":"Bocadillo en hoja de bijao junto a una guayaba","titulo":"Bocadillo veleño","resumen":"Guayaba, azúcar y hoja de bijao. Conoce el dulce que lleva el nombre de nuestra tierra.","texto":["En la provincia de Vélez, las familias han transmitido por generaciones el oficio de transformar la guayaba en bocadillo. El punto de cocción se aprende mirando cómo se despega la mezcla de la paila.","La pulpa de guayabas rojas y blancas se cocina con azúcar. Al poner la pasta en moldes se forman las franjas claras que enmarcan el centro rojo. Una vez frío, el dulce se corta y se envuelve en hoja de bijao seca.","Prueba una tajada con queso fresco. El contraste entre la sal del queso y la dulzura de la fruta se conoce en Colombia como casado."]}
+  ],
+  "voces":[
+    {"texto":"Lo que más me gusta de agosto es salir a ver las flores y terminar bailando en la calle.","autor":"Comentario de ejemplo"},
+    {"texto":"Abro la hoja de bijao y vuelvo a las tardes de bocadillo con queso en casa de mi abuela.","autor":"Comentario de ejemplo"},
+    {"texto":"En Vélez, hasta los que llegamos de visita acabamos aprendiendo una copla.","autor":"Comentario de ejemplo"}
+  ]
+}
