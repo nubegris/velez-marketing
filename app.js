@@ -151,14 +151,19 @@ async function initVoices(fallback,url) {
       button.disabled = false;
     }
   };
-  $('#participa').hidden = false;
+  const notice = $('#estado-voces');
+  notice.hidden = false;
+  notice.textContent = 'Cargando comentarios…';
   try {
-    const response = await fetch(url,{cache:'no-store'});
+    const response = await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000)});
     const items = await response.json();
-    if (response.ok && Array.isArray(items) && items.length) {
+    if (!response.ok || !Array.isArray(items)) throw new Error();
+    notice.hidden = true;
+    $('#participa').hidden = false;
+    if (items.length) {
       display(items.concat(fallback.filter(item => item.autor !== 'Comentario de ejemplo')));
     }
   } catch {
-    // Keep the editorial selection when Google is unavailable.
+    notice.textContent = 'No se pudo conectar con el formulario de comentarios. Recarga la página para volver a intentarlo.';
   }
 }

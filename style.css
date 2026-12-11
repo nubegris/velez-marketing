@@ -97,3 +97,4 @@ h3{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.03em;margin:8px 0}
 #comentario button{color:white;font-size:17px}
 #comentario button:disabled{opacity:.6}
 #comentario [role=status]:not(:empty){margin-top:16px}
+#estado-voces{text-align:center;margin:0 var(--pad) 35px}
