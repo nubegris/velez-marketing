@@ -8,7 +8,7 @@ header,footer,#voces{justify-content:space-between;padding:0 var(--pad)}
 header{height:84px;position:relative;z-index:2}
 .logo{font:bold 52px 'Times New Roman',serif;letter-spacing:-3px}
 .logo svg{width:37px;margin-left:5px}
-nav{gap:3vw;font-weight:bold}
+nav{gap:2vw;font-weight:bold}
 nav>*{padding:9px 0}
 nav a:first-child,nav>*:hover,footer a:hover{color:var(--red);box-shadow:0 2px var(--red)}
 #menu{display:none}
@@ -55,10 +55,11 @@ article{padding:0 6% 5%}
 article img{width:114%;margin:0 -7% 25px;max-height:34vh;object-fit:cover}
 article h2{font-size:38px}
 audio{display:block;width:100%;margin-top:15px}
-@media(max-width:850px){
+@media(max-width:1050px){
 header{height:70px}.logo{font-size:42px}.logo svg{width:31px}
 #menu{display:block;font-size:26px}
 nav{display:none;position:absolute;top:100%;left:0;background:var(--cream);width:100%;padding-bottom:24px}
+nav.open{max-height:calc(100dvh - 70px);overflow:auto;justify-content:flex-start}
 nav.open,#voces,footer{display:flex;flex-direction:column;gap:16px;text-align:center}
 #bocadillo div{padding:35px var(--pad)}
 }
@@ -75,3 +76,15 @@ h1{font-size:clamp(60px,17vw,86px)}
 #voces{padding-block:40px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.cards img{transition:none}}
+#lugares,#como-llegar{padding:clamp(36px,5vw,75px) var(--pad)}
+.destinos,.rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:32px;margin-top:32px}
+.destinos img{display:block;width:100%;aspect-ratio:2;border-radius:6px;margin-bottom:20px}
+.destinos small,.rutas a{color:#a22d2e}
+h3{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.03em;margin:8px 0}
+.destinos p{margin:10px 0 0}
+#como-llegar{background:#f2ecdc}
+.rutas{grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr))}
+.rutas>div{display:flex;flex-direction:column;border-top:1px solid #bcab84;padding-top:14px}
+.rutas p{margin:6px 0 22px}
+.rutas a{margin-top:auto;font-weight:bold;width:fit-content}
+.rutas a:hover{text-decoration:underline}

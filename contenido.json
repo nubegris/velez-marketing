@@ -6,6 +6,27 @@
     {"nombre":"Música","imagen":"media/2.webp","alt":"Manos tocando un instrumento de cuerda","titulo":"Guabina y tiple","texto":["En la guabina veleña, las voces se encuentran para cantar coplas a capela. Entre una copla y otra, los instrumentos retoman el torbellino. Escucha cómo el rasgueo del tiple marca el paso para volver a bailar."],"audio":"media/aire.mp3","credito":"Aire en tres tiempos · Maqueta instrumental digital original"},
     {"nombre":"Bocadillo","imagen":"media/3.webp","alt":"Bocadillo en hoja de bijao junto a una guayaba","titulo":"Bocadillo veleño","resumen":"Guayaba, azúcar y hoja de bijao. Conoce el dulce que lleva el nombre de nuestra tierra.","texto":["En la provincia de Vélez, las familias han transmitido por generaciones el oficio de transformar la guayaba en bocadillo. El punto de cocción se aprende mirando cómo se despega la mezcla de la paila.","La pulpa de guayabas rojas y blancas se cocina con azúcar. Al poner la pasta en moldes se forman las franjas claras que enmarcan el centro rojo. Una vez frío, el dulce se corta y se envuelve en hoja de bijao seca.","Prueba una tajada con queso fresco. El contraste entre la sal del queso y la dulzura de la fruta se conoce en Colombia como casado."]}
   ],
+  "lugares":[
+    {
+      "nombre":"La Cueva del Indio",
+      "municipio":"Vélez",
+      "imagen":"media/lugar0.webp",
+      "alt":"Ilustración del paisaje montañoso visto desde una cueva",
+      "descripcion":"Desde la entrada de la cueva, mira cómo cambia la luz sobre la roca. Antes de salir, confirma con un guía local si el acceso está habilitado y qué equipo necesitas para el recorrido."
+    },
+    {
+      "nombre":"El Hoyo del Aire",
+      "municipio":"La Paz",
+      "imagen":"media/lugar1.webp",
+      "alt":"Ilustración de una profunda cavidad rodeada de bosque",
+      "descripcion":"En el vecino municipio de La Paz, una enorme abertura en el terreno deja a la vista paredes de roca casi verticales. Coordina la visita con un guía de la zona y observa la formación desde un punto seguro, lejos del borde."
+    }
+  ],
+  "rutas":[
+    {"origen":"Bogotá","pasos":["Ubaté, Cundinamarca","Chiquinquirá, Boyacá","Barbosa, Santander"]},
+    {"origen":"Medellín","pasos":["Puerto Berrío, Antioquia","Cimitarra, Santander","Landázuri, Santander"]},
+    {"origen":"Bucaramanga","pasos":["San Gil, Santander","Socorro, Santander","Oiba, Santander"]}
+  ],
   "voces":[
     {"texto":"Lo que más me gusta de agosto es salir a ver las flores y terminar bailando en la calle.","autor":"Comentario de ejemplo"},
     {"texto":"Abro la hoja de bijao y vuelvo a las tardes de bocadillo con queso en casa de mi abuela.","autor":"Comentario de ejemplo"},

@@ -26,7 +26,43 @@ function carousel(selector,items,render) {
   render(items[0],0);
 }
 
-function show({portada,temas,voces}) {
+function renderTravel(lugares,rutas) {
+  function append(parent,tag,text) {
+    const element = document.createElement(tag);
+    if (text) element.textContent = text;
+    parent.append(element);
+    return element;
+  }
+
+  for (const lugar of lugares) {
+    const card = append($('.destinos'),'div');
+    const img = append(card,'img');
+    img.loading = 'lazy';
+    setImage(img,lugar);
+    append(card,'small',lugar.municipio + ', Santander');
+    append(card,'h3',lugar.nombre);
+    append(card,'p',lugar.descripcion);
+  }
+
+  for (const {origen,pasos} of rutas) {
+    const card = append($('.rutas'),'div');
+    append(card,'h3','Desde ' + origen);
+    const towns = pasos.map(stop => stop.split(',')[0]);
+    append(card,'p',[...towns,'Vélez'].join(' → '));
+    const link = append(card,'a','Ver en Google Maps ↗');
+    link.setAttribute('aria-label','Ver ruta desde ' + origen + ' en Google Maps');
+    const params = new URLSearchParams({
+      api: '1', origin: origen + ', Colombia', destination: 'Vélez, Santander, Colombia',
+      waypoints: pasos.map(stop => stop + ', Colombia').join('|'), travelmode: 'driving'
+    });
+    link.href = 'https://www.google.com/maps/dir/?' + params;
+    link.target = '_blank';
+    link.rel = 'noopener';
+  }
+}
+
+function show({portada,temas,voces,lugares,rutas}) {
+  renderTravel(lugares,rutas);
   $('h1').textContent = portada.titulo;
   const slides = [portada,...temas];
   carousel('#hero .controls',slides,(item,i) => {

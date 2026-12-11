@@ -11,3 +11,5 @@ Sitio estático en español. Desde esta carpeta ejecuta `python3 -m http.server 
 5. Guarda los cambios en main. Si trabajas localmente, verifica el formato con `python3 -m json.tool contenido.json` antes de subirlos.
 
 GitHub Pages utiliza la raíz de main (Settings → Pages → Deploy from a branch). Todo el contenido del sitio es público.
+
+En `lugares` agrega destinos con nombre, municipio, imagen, alt y descripción. En `rutas` indica el origen y las paradas en orden, con el formato «Municipio, Departamento». El sitio genera los enlaces a Google Maps con destino a Vélez.
