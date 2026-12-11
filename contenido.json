@@ -1,4 +1,5 @@
 {
+  "vocesURL":"",
   "portada": {"titulo":"Descubre Vélez","imagen":"media/velez.webp","alt":"Tejados de barro entre las montañas de Santander"},
   "temas":[
     {"nombre":"Eventos","imagen":"media/0.webp","alt":"Desfile con sombreros y pañuelos rojos","titulo":"Agosto en Vélez","texto":["El Festival Nacional de la Guabina y el Tiple reúne a cantadoras, músicos y bailarines. En el Desfile de las Flores, las calles se llenan de arreglos florales que las familias preparan con semanas de anticipación.","Las fiestas suelen celebrarse en agosto. Las fechas y los horarios de la próxima edición están por confirmar."]},

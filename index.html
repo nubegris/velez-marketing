@@ -34,6 +34,17 @@
   <div class="rutas"></div>
 </section>
 <section id="voces"><h2>Voces de Vélez</h2><div aria-live="polite"><blockquote></blockquote><small></small></div><div class="controls"><button aria-label="Comentario anterior">←</button><button aria-label="Comentario siguiente">→</button></div></section>
+<details id="participa" hidden>
+  <summary>Comparte tu experiencia</summary>
+  <form id="comentario">
+    <label>Nombre o seudónimo<input name="autor" required maxlength="45" autocomplete="nickname"></label>
+    <label>¿Qué te gusta de Vélez?<textarea name="texto" required maxlength="500" rows="4" placeholder="Cuéntanos en hasta 500 caracteres"></textarea></label>
+    <input name="web" hidden tabindex="-1" autocomplete="off">
+    <label><input type="checkbox" required name="permiso" value="si"> Autorizo que se guarden mi nombre y comentario en Google Sheets y se publiquen aquí después de la revisión. No incluyo datos de contacto.</label>
+    <button class="cta" type="submit">Enviar comentario</button>
+    <div role="status"></div>
+  </form>
+</details>
 </main>
 <footer>Vélez · Santander, Colombia <small>Imágenes ilustrativas generadas con IA</small><a href="#inicio">Volver arriba ↑</a></footer>
 <dialog><form method="dialog"><button aria-label="Cerrar">×</button></form><article></article></dialog>

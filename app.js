@@ -61,7 +61,7 @@ function renderTravel(lugares,rutas) {
   }
 }
 
-function show({portada,temas,voces,lugares,rutas}) {
+function show({portada,temas,voces,vocesURL,lugares,rutas}) {
   renderTravel(lugares,rutas);
   $('h1').textContent = portada.titulo;
   const slides = [portada,...temas];
@@ -69,10 +69,7 @@ function show({portada,temas,voces,lugares,rutas}) {
     setImage($('#vista'),item);
     $('output').textContent = String(i+1).padStart(2,'0')+'  /  '+String(slides.length).padStart(2,'0');
   });
-  carousel('#voces .controls',voces,item => {
-    $('blockquote').textContent = '“'+item.texto+'”';
-    $('#voces small').textContent = item.autor;
-  });
+  initVoices(voces,vocesURL);
   temas.slice(0,3).forEach((item,index) => {
     const card = document.createElement('button');
     card.dataset.index = index;
@@ -119,3 +116,49 @@ fetch('contenido.json').then(response => response.json()).then(show).catch(error
   console.error(error);
   $('main').textContent = 'No se pudo cargar el contenido. Vuelve a cargar la página.';
 });
+
+async function initVoices(fallback,url) {
+  function display(items) {
+    carousel('#voces .controls',items,item => {
+      $('blockquote').textContent = '“'+item.texto+'”';
+      $('#voces small').textContent = item.autor;
+    });
+  }
+  display(fallback);
+  if (!url) return;
+  const form = $('#comentario');
+  const status = form.querySelector('[role=status]');
+  const button = form.querySelector('button');
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (button.disabled) return;
+    const body = new URLSearchParams(new FormData(form));
+    if (!body.get('autor').trim() || !body.get('texto').trim()) {
+      status.textContent = 'Escribe tu nombre o seudónimo y un comentario.';
+      return;
+    }
+    button.disabled = true;
+    status.textContent = 'Enviando…';
+    try {
+      const response = await fetch(url,{method:'POST',body,signal:AbortSignal.timeout(30000)});
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) throw new Error();
+      form.reset();
+      status.textContent = '¡Gracias! Tu comentario está pendiente de revisión.';
+    } catch {
+      status.textContent = 'No pudimos confirmar el envío. Conserva tu texto e inténtalo más tarde.';
+    } finally {
+      button.disabled = false;
+    }
+  };
+  $('#participa').hidden = false;
+  try {
+    const response = await fetch(url,{cache:'no-store'});
+    const items = await response.json();
+    if (response.ok && Array.isArray(items) && items.length) {
+      display(items.concat(fallback.filter(item => item.autor !== 'Comentario de ejemplo')));
+    }
+  } catch {
+    // Keep the editorial selection when Google is unavailable.
+  }
+}

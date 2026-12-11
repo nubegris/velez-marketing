@@ -24,7 +24,7 @@ span,.controls button{font:24px/1 Arial}
 .controls{gap:12px}
 #hero .controls{position:absolute;bottom:32px;right:var(--pad)}
 output{white-space:pre;margin-right:8px;text-shadow:0 1px 5px black}
-.controls button,form button{border:1px solid;border-radius:50%;width:44px;height:44px}
+.controls button,dialog form button{border:1px solid;border-radius:50%;width:44px;height:44px}
 #hero button{background:#10241e40}
 .controls button:hover,#hero button:hover{background:var(--red);color:white}
 #vida{padding:45px var(--pad) 50px}
@@ -50,7 +50,7 @@ footer{padding-block:28px;border-top:1px solid #d7cdb5;font-size:16px}
 dialog{background:var(--cream);color:inherit;border:none;border-radius:14px;padding:0;width:min(92%,630px)}
 dialog::backdrop{background:#00170fbb}
 body:has(dialog[open]){overflow:hidden}
-form button{position:absolute;right:12px;top:12px;background:var(--cream);font-size:30px;border:0}
+dialog form button{position:absolute;right:12px;top:12px;background:var(--cream);font-size:30px;border:0}
 article{padding:0 6% 5%}
 article img{width:114%;margin:0 -7% 25px;max-height:34vh;object-fit:cover}
 article h2{font-size:38px}
@@ -88,3 +88,12 @@ h3{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.03em;margin:8px 0}
 .rutas p{margin:6px 0 22px}
 .rutas a{margin-top:auto;font-weight:bold;width:fit-content}
 .rutas a:hover{text-decoration:underline}
+#voces [aria-live]{min-width:0;overflow-wrap:anywhere}
+#participa{margin:-16px auto 48px;width:min(88%,640px)}
+#participa summary{cursor:pointer;text-align:center;color:#a22d2e;font-weight:bold}
+#comentario{background:#f2ecdc;padding:5%;border-radius:8px;margin-top:20px;line-height:1.45}
+#comentario label{display:block;margin-bottom:18px}
+#comentario input[name=autor],#comentario textarea{display:block;width:100%;margin-top:5px;border:1px solid #938b77;border-radius:4px;padding:12px;font:inherit;color:inherit;resize:vertical}
+#comentario button{color:white;font-size:17px}
+#comentario button:disabled{opacity:.6}
+#comentario [role=status]:not(:empty){margin-top:16px}
